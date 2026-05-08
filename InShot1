@@ -1,0 +1,15 @@
+[
+  {
+    "appName": "InShot",
+    "packageName": "com.camerasideas.instashot",
+    "versionCode": 1529,
+    "updateUrl": "https://t.me/romanticboymizan1",
+    "title": "New Update Available!",
+    "description": "আপনার অ্যাপটির ভার্সন পুরনো হয়ে গেছে। নিরবচ্ছিন্ন সেবার জন্য অনুগ্রহ করে নতুন ভার্সনটি আপডেট করে নিন।",
+    "isForce": false,
+    "isExpired": true,
+    "expiryDate": "2026-09-08",
+    "closeButtonText": "Cancel",
+    "updateButtonText": "Get Update"
+  }
+]
